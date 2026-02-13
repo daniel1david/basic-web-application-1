@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>House Keeping</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">
+</head>
+
+<body>
+  <h1>Welcome, what would you like to do?</h1>
+
+  <div class="select-container">
+    <div>
+      <label id="task-label">Select a task:</label>
+      <select name="task" id="task">
+        <option value="select">--Select--</option>
+        <option value="to-do">To-do</option>
+        <option value="calculator">Use calculator</option>
+        <option value="password-generator">Generate password</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- to do list -->
+  <div class="to-do-container" style="display: none">
+    <div class="to-do-item">
+      <input type="checkbox" class="checkBtn" />
+      <input type="text" placeholder="Enter a task" class="to-do-label" />
+      <button class="removeItem" value="remove">x</button>
+      <br />
+    </div>
+    <div class="to-do-item">
+      <input type="checkbox" class="checkBtn" />
+      <input type="text" placeholder="Enter a task" class="to-do-label" />
+      <button class="removeItem" value="remove">x</button>
+      <br />
+    </div>
+    <div class="to-do-item">
+      <input type="checkbox" class="checkBtn" />
+      <input type="text" placeholder="Enter a task" class="to-do-label" />
+      <button class="removeItem" value="remove">x</button>
+      <br />
+    </div>
+    <p id="addToDo">Add item</p>
+  </div>
+
+  <!-- calculator -->
+  <div class="calculator-container" style="display: none">
+    <input id="display" readonly />
+    <div id="keys">
+      <button onclick="addToDisplay('+')" class="operator-btn">+</button>
+      <button onclick="addToDisplay('7')">7</button>
+      <button onclick="addToDisplay('8')">8</button>
+      <button onclick="addToDisplay('9')">9</button>
+      <button onclick="addToDisplay('-')" class="operator-btn">-</button>
+      <button onclick="addToDisplay('4')">4</button>
+      <button onclick="addToDisplay('5')">5</button>
+      <button onclick="addToDisplay('6')">6</button>
+      <button onclick="addToDisplay('*')" class="operator-btn">*</button>
+      <button onclick="addToDisplay('1')">1</button>
+      <button onclick="addToDisplay('2')">2</button>
+      <button onclick="addToDisplay('3')">3</button>
+      <button onclick="addToDisplay('/')" class="operator-btn">/</button>
+      <button onclick="addToDisplay('0')">0</button>
+      <button onclick="addToDisplay('.')">.</button>
+      <button onclick="clearDisplay()">c</button>
+      <button onclick="calculate()">=</button>
+    </div>
+  </div>
+
+  <!-- password generator -->
+  <div class="password-container" style="display: none">
+    <input id="passwordDisplay" readonly placeholder="Your password will appear here" />
+    <button class="removeItem" onclick="clearPassword()">x</button>
+    <div id="message"></div>
+    <button id="passwordBtn" onclick="generatePassword()">Generate password</button>
+    <input type="number" id="passwordLength" min="8" placeholder="Password length" />
+  </div>
+  <script src="index.js"></script>
+</body>
+
+</html>

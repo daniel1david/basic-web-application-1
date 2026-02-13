@@ -1,0 +1,203 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  background-image: linear-gradient(
+    to top,
+    #20252c 0%,
+    #333a45 8%,
+    #f5f5f5 40%,
+    #f5f5f5 100%
+  );
+  color: #111;
+}
+
+.active {
+  display: block !important;
+}
+
+h1 {
+  text-align: center;
+  color: rgb(20, 20, 20);
+}
+
+.select-container {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+#task-label {
+  font-weight: bold;
+}
+
+#task-label,
+#task {
+  width: 200px;
+  padding: 0.2rem;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.to-do-container {
+  margin: 70px auto;
+  width: fit-content;
+}
+
+.to-do-container .to-do-item {
+  max-width: 20rem;
+  display: block;
+}
+
+.removeItem {
+  border: none;
+  font-weight: bold;
+  color: rgb(109, 109, 109);
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.to-do-label {
+  width: 15rem;
+  height: 1.7rem;
+  font-size: 1rem;
+  border: 1px solid rgb(80, 80, 80);
+  border-top: none;
+  border-right: none;
+  border-left: none;
+  border-bottom-left-radius: 3px;
+  margin-left: 7px;
+  margin-bottom: 7px;
+}
+
+.to-do-item input[type="checkbox"]:checked + .to-do-label {
+  color: grey;
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+#addToDo {
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-left: 30px;
+  color: rgb(109, 109, 109);
+  cursor: pointer;
+}
+
+#addToDo:hover, .removeItem:hover {
+  color: rgb(77, 77, 77);
+}
+
+#addToDo:active, .removeItem:active {
+  color: rgb(151, 151, 151);
+}
+
+.calculator-container {
+  margin: 0 auto;
+  text-align: center;
+  background-color: rgb(60, 60, 60);
+  border-radius: 5px;
+  max-width: 500px; /* Adjust for smaller displays */
+}
+
+.calculator-container button {
+  margin: 3px;
+  height: 2.3rem;
+  border: 1px solid grey;
+  font-size: 1.5rem;
+}
+
+#keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 25px;
+}
+
+#keys button {
+  color: white;
+  background-color: rgb(84, 84, 84);
+  font-weight: bold;
+  border-radius: 50px;
+}
+
+#keys button:hover {
+  background-color: rgb(72, 72, 72);
+}
+
+#keys button:active {
+  background-color: rgb(109, 109, 109);
+}
+
+#keys .operator-btn {
+  background-color: rgb(255, 167, 5);
+  border: none;
+}
+
+#keys .operator-btn:hover {
+  background-color: rgb(255, 153, 0);
+}
+
+#keys .operator-btn:active {
+  background-color: rgb(255, 176, 58);
+}
+
+#display {
+  font-size: 2rem;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+.password-container {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.password-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 300px;
+  margin: 0 auto; 
+}
+
+#passwordDisplay,
+#passwordLength {
+  width: 300px;
+  padding: 0.9rem;
+  text-align: center;
+  box-sizing: border-box;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+#passwordBtn {
+  font-size: 1rem;
+  background-color: rgb(98, 182, 255);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 1rem;
+  margin-bottom: 20px;
+  cursor: pointer;
+  width: 300px;
+}
+
+#passwordBtn:hover {
+  font-size: 1.01rem;
+  background-color: rgb(122, 193, 255);
+}
+
+#passwordBtn:active {
+  font-size: 0.99rem;
+  background-color: rgb(98, 182, 255);
+}
+
+#message {
+  color: #d32f2f; 
+  min-height: 1.2em;
+}
